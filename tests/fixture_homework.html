@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>作业页夹具（homework.py 自检用）</title>
+<style>
+  body { font-family: system-ui, sans-serif; padding: 16px; }
+  .radio_xtb { padding: 6px 10px; border: 1px solid #bbb; margin: 4px 0; cursor: pointer; max-width: 320px; }
+  textarea { width: 320px; height: 60px; }
+  .submit-btn { margin-top: 10px; }
+  #status { background: #f3f3f3; padding: 8px; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+  <div class="examquestion-title" id="qtitle"></div>
+  <div class="examquestion-main" id="qmain"></div>
+  <button class="submit-btn" id="submit">提交</button>
+  <pre id="status">idle</pre>
+
+<script>
+  var type = new URLSearchParams(location.search).get('type') || 'judge';
+  var DATA = {
+    judge: {
+      title: '地球是圆的。',
+      html: '<div class="radio_xtb panduan">对</div><div class="radio_xtb panduan">错</div>'
+    },
+    choice: {
+      title: '下列哪个是编程语言？',
+      html: '<div class="radio_xtb select">A. 番茄</div>'
+          + '<div class="radio_xtb select">B. 白菜</div>'
+          + '<div class="radio_xtb select">C. Python</div>'
+          + '<div class="radio_xtb select">D. 石头</div>'
+    },
+    fill: {
+      title: '植物的光合作用主要发生在哪个细胞器？',
+      html: '<textarea placeholder="请输入答案"></textarea>'
+    }
+  };
+  var picked = [];
+  document.getElementById('qtitle').textContent = DATA[type].title;
+  document.getElementById('qmain').innerHTML = DATA[type].html;
+
+  document.querySelectorAll('.radio_xtb').forEach(function (el) {
+    el.addEventListener('click', function () { picked.push('picked:' + el.innerText.trim()); });
+  });
+  var ta = document.querySelector('textarea');
+  if (ta) ta.addEventListener('input', function () { picked.push('typed:' + ta.value); });
+
+  document.getElementById('submit').addEventListener('click', function () {
+    document.getElementById('status').textContent = 'submitted|' + picked.join(',');
+  });
+</script>
+</body>
+</html>

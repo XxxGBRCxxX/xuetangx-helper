@@ -1,0 +1,6 @@
+{
+ "_说明": "改课程就把 course_url 换成你要刷的那节课的任意课时地址；换端口改 cdp_port / webui_port",
+ "course_url": "https://www.xuetangx.com/learn/space/Wuhanty04021002450/Wuhanty04021002450/31377442/video/85304246",
+ "cdp_port": 9223,
+ "webui_port": 8788
+}
