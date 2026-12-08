@@ -126,13 +126,13 @@ python scripts/boot.py
 
 本项目在设计与实现过程中参考了以下开源项目与技术资料：
 
-- [GitHub 仓库（xuetangx-complete）](https://github.com/panglihaoshuai/xuetangx-complete)
+- [GitHub 仓库](https://github.com/panglihaoshuai/xuetangx-complete) — xuetangx-complete
 - [学堂在线视频心跳接口](https://www.xuetangx.com/video-log/heartbeat/)
 - [学堂在线站点](https://www.xuetangx.com)
 - [OpenCLI 包所在 npm 镜像](https://registry.npmmirror.com)
-- [FlapPearLabs/xuetangx-complete（学堂在线刷课主线参考（心跳与进度上报））](https://github.com/FlapPearLabs/xuetangx-complete)
-- [FlapPearLabs/xuetangx（同一作者的早期实现（接口与参数对照））](https://github.com/FlapPearLabs/xuetangx)
-- [alphacep/vosk-api（离线语音识别（语音题字幕思路参考））](https://github.com/alphacep/vosk-api)
+- [FlapPearLabs/xuetangx-complete](https://github.com/FlapPearLabs/xuetangx-complete) — 学堂在线刷课主线参考（心跳与进度上报）
+- [FlapPearLabs/xuetangx](https://github.com/FlapPearLabs/xuetangx) — 同一作者的早期实现（接口与参数对照）
+- [alphacep/vosk-api](https://github.com/alphacep/vosk-api) — 离线语音识别（语音题字幕思路参考）
 
 感谢原作者的公开工作。
 
