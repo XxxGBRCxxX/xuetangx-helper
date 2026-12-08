@@ -135,9 +135,9 @@ python scripts/boot.py
 
 ## 引用的资源与接口
 
-- [object Object]
-- [object Object]
-- [object Object]
+- [清华 PyPI 镜像（安装脚本使用）](https://pypi.tuna.tsinghua.edu.cn/simple)
+- [Python 官方下载](https://www.python.org/downloads/)
+- [MIT 许可证原文](https://opensource.org/licenses/MIT)
 
 ## 关于 Vibe Coding
 
