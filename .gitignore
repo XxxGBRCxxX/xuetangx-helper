@@ -28,3 +28,8 @@ logs/
 # 系统
 .DS_Store
 Thumbs.db
+
+# 可直接运行的成品包随仓库发布（其余 dist 产物仍忽略）
+!dist/
+dist/*
+!dist/*.zip
