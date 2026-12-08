@@ -109,11 +109,15 @@
 https://github.com/XxxGBRCxxX/xuetangx-helper/raw/main/dist/xuetangx-helper-1.0.0.zip
 ```
 
-[点此直接下载](https://github.com/XxxGBRCxxX/xuetangx-helper/raw/main/dist/xuetangx-helper-1.0.0.zip)（72,120 字节 / 0.07 MB）—— 也可以到仓库 dist/ 目录自己取。
+[点此直接下载](https://github.com/XxxGBRCxxX/xuetangx-helper/raw/main/dist/xuetangx-helper-1.0.0.zip)（72,120 字节 / 0.1 MB）—— 也可以到仓库 dist/ 目录自己取。
 
 ```
 SHA256  b88bf1ed5e939c4bc808eb17de77cd57f183fecffa0766fedae6fd359ac3d81b
 ```
+
+更新于 2026-12-08（文件在仓库里最后一次变化的时间）。
+
+打不开 GitHub 时把下载地址套一层镜像：`https://gh-proxy.com/` + 原地址（服务器直出）。
 
 解压后先跑 `install.bat`（要求 Python 3.10+），装完按 README 里的命令启动；`dist/` 里另有一个更全的 `xuetangx-complete-*.zip`。
 
