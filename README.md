@@ -130,6 +130,9 @@ python scripts/boot.py
 - [学堂在线视频心跳接口](https://www.xuetangx.com/video-log/heartbeat/)
 - [学堂在线站点](https://www.xuetangx.com)
 - [OpenCLI 包所在 npm 镜像](https://registry.npmmirror.com)
+- [FlapPearLabs/xuetangx-complete（学堂在线刷课主线参考（心跳与进度上报））](https://github.com/FlapPearLabs/xuetangx-complete)
+- [FlapPearLabs/xuetangx（同一作者的早期实现（接口与参数对照））](https://github.com/FlapPearLabs/xuetangx)
+- [alphacep/vosk-api（离线语音识别（语音题字幕思路参考））](https://github.com/alphacep/vosk-api)
 
 感谢原作者的公开工作。
 
