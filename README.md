@@ -101,6 +101,22 @@
 
 `Python` `Playwright` `Chrome CDP` `ThreadingHTTPServer`
 
+## 直接下载
+
+本仓库自带可运行成品：
+
+```
+https://github.com/XxxGBRCxxX/xuetangx-helper/raw/main/dist/xuetangx-helper-1.0.0.zip
+```
+
+[点此直接下载](https://github.com/XxxGBRCxxX/xuetangx-helper/raw/main/dist/xuetangx-helper-1.0.0.zip)（72,120 字节 / 0.07 MB）—— 也可以到仓库 dist/ 目录自己取。
+
+```
+SHA256  b88bf1ed5e939c4bc808eb17de77cd57f183fecffa0766fedae6fd359ac3d81b
+```
+
+解压后先跑 `install.bat`（要求 Python 3.10+），装完按 README 里的命令启动；`dist/` 里另有一个更全的 `xuetangx-complete-*.zip`。
+
 ## 快速开始
 
 **环境**
